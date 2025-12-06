@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tools / Caches
+.hf_cache/
+.chroma/
+chroma_db/
+
+# Streamlit
+.streamlit/
+
+# Logs
+logs/
+*.log
+hs_err_pid*.log
+replay_pid*.log
+flutter_*.log
+
+# Build files
+build/
+*.iml
+.gradle/
+.idea/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+pubspec.lock
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+local.properties
+*.keystore
+
+# iOS
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+*.xcworkspace
+xcuserdata/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Test files
+test_*.py
+*_test.py
+*_simple.py
+test_*.html
+
+# Temporary files
+*.tmp
+*.temp
+e -i* 
+ 
+# Models & Data
+models/
+data/
+*.keras
+*.h5
+*.hdf5
+
+# IDE
+.vscode/
